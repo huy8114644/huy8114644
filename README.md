@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <em>Specializing in Zero-Trust Architecture, Shift-Left CI/CD Pipelines, Kubernetes Hardening, Policy-as-Code, Security Automation & SOAR.</em>
+  <em>Specializing in Zero-Trust Architecture, Shift-Left CI/CD Pipelines, Kubernetes Hardening, Policy-as-Code, Security Observability, Supply-Chain Security and SOAR.</em>
 </p>
 
 ---
@@ -19,11 +19,12 @@ I am a **Senior DevSecOps & Cloud Security Engineer** with 6+ years of experienc
 
 My core focus is designing and operating **Automated Security Golden Paths & SOAR Playbooks**—enabling engineering teams to ship high-velocity, production-grade cloud workloads without sacrificing compliance, data privacy, or security posture.
 
-- 🛡️ **Shift-Left Security:** Automated SAST (Semgrep), SCA (Trivy), Secret Scanning (Gitleaks), and DAST (OWASP ZAP) with GitHub Security SARIF integration.
-- 🔐 **Supply Chain Security:** SLSA Level 3 compliance, SBOM generation (Syft/CycloneDX), and keyless cryptographic container signing (Cosign / Sigstore OIDC).
-- ☸️ **Kubernetes Hardening:** Pod Security Standards (PSS Restricted), Kyverno & OPA/Gatekeeper admission control, Cilium/Calico Zero-Trust NetworkPolicies, and Falco eBPF runtime threat detection.
-- ☁️ **Cloud Infrastructure as Code:** Terraform / OpenTofu enterprise modules compliant with CIS AWS Foundations Benchmark 3.0, verified via Checkov and tfsec.
-- ⚡ **Security Automation & SOAR:** Event-driven Python auto-remediation engine for AWS GuardDuty, Security Hub, and K8s threat containment with zero human delay.
+- 🛡️ **Shift-Left Security:** Reusable SAST, SCA, secret-scanning, container and SBOM checks with explicit limitations and review evidence.
+- 🔐 **Supply-Chain Security:** Offline SBOM subject binding, provenance policy, detached signature verification and tamper rejection, with a clear Cosign/admission handoff.
+- ☸️ **Kubernetes Hardening:** Kyverno, NetworkPolicy and Falco fixture validation with explicit boundaries around cluster, CNI and GitOps dependencies.
+- ☁️ **Cloud Infrastructure as Code:** Terraform AWS security modules reviewed with formatting, validation and advisory scanner gates.
+- 📡 **Security Observability:** Deterministic detection rules with event IDs, trace IDs, Prometheus alert rules and local Grafana/Loki/Tempo review.
+- ⚡ **Security Automation & SOAR:** Fixture-driven Python remediation handlers with mocked tests and documented production integration requirements.
 
 ---
 
@@ -129,6 +130,18 @@ flowchart LR
 - Discover unattached EBS volumes, aged snapshots, idle load balancers and old ECR images.
 - Produce review reports and estimated monthly savings with documented assumptions.
 - Offline fixtures and mocked AWS tests; findings require owner review before any cleanup.
+
+### 7. [supply-chain-provenance-attestation-lab](https://github.com/huy8114644/supply-chain-provenance-attestation-lab)
+> **Offline Software Supply-Chain Provenance and Attestation Lab**
+- Bind an artifact digest to an SPDX SBOM, in-toto/SLSA-style provenance and a detached signature.
+- Reject unsigned, tampered, wrong-builder and unsupported-predicate evidence with deterministic tests.
+- Provide a documented handoff to Cosign, OCI registries and Kubernetes admission without claiming those integrations are present.
+
+### 8. [security-observability-detection-lab](https://github.com/huy8114644/security-observability-detection-lab)
+> **Fixture-Driven Security Detection and Observability Lab**
+- Normalize synthetic security events and evaluate failed-login, privileged-action, policy-denial and SLO-burn rules.
+- Correlate detections with event IDs and trace IDs across OpenTelemetry, Prometheus, Loki, Tempo and Grafana.
+- Keep remediation out of scope and label fixture output clearly before any production ingestion is added.
 
 ---
 
