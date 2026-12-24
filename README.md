@@ -94,28 +94,27 @@ flowchart LR
 
 ### 1. [enterprise-devsecops-pipeline](https://github.com/huy8114644/enterprise-devsecops-pipeline)
 > **Production-grade Reusable DevSecOps Golden Path Pipeline**
-- Automated Security Gates: Gitleaks (Secrets) ➔ Semgrep (SAST) ➔ Trivy (SCA) ➔ Distroless Build ➔ Trivy Container Scan ➔ Syft (SBOM) ➔ Cosign Keyless Image Signing ➔ OWASP ZAP (DAST).
-- Uploads SARIF alerts natively into GitHub Security tab.
-- Scheduled daily CVE vulnerability assessment and automated remediation.
+- Go service security CI lab with advisory Gitleaks, Semgrep, Trivy, image-build and Syft SBOM stages.
+- Source-commit-keyed validation evidence with explicit scanner and deployment limitations.
+- Cosign signing, registry publication, GitOps and runtime deployment remain documented handoff boundaries.
 
 ### 2. [cloud-security-auto-remediation](https://github.com/huy8114644/cloud-security-auto-remediation)
 > **Cloud Security SOAR & Event-Driven Auto-Remediation Engine**
-- Automated zero-human-delay threat containment for AWS GuardDuty, Security Hub, and Kubernetes audit logs.
-- Automated playbooks for compromised IAM Access Key deactivation, S3 Block Public Access enforcement, EC2/Pod quarantine isolation.
-- Engineered with Python 3.12, AsyncIO, Pydantic v2, and rich Slack/Telegram incident response cards.
+- Synchronous Pydantic finding models and dispatcher handlers for IAM, S3, EC2 and Kubernetes examples.
+- Mocked remediation and notification formatting tests with dry-run sample input.
+- Authenticated event transport, durable audit storage, approvals and live cloud changes remain future integration work.
 
 ### 3. [hardened-k8s-gitops-platform](https://github.com/huy8114644/hardened-k8s-gitops-platform)
 > **Zero-Trust Kubernetes Hardening & GitOps Blueprint**
-- Kyverno Policy-as-Code enforcing Pod Security Standards (PSS) Restricted: block privileged pods, require read-only root filesystems, drop all capabilities, enforce non-root UID.
-- Zero-Trust Calico NetworkPolicies (Default Deny Ingress/Egress, DNS egress allowlist).
-- Falco eBPF runtime threat detection rules (shell spawned in pod, sensitive directory tampering).
-- HashiCorp Vault Agent Injector configuration for dynamic database credential leasing.
+- Kyverno policies, NetworkPolicy manifests and Falco rule examples with positive and negative fixture validation.
+- Explicit boundaries around cluster installation, CNI packet enforcement, Falco engine tuning and GitOps reconciliation.
+- No Vault Agent Injector, mTLS or production cluster deployment is claimed by this repository.
 
 ### 4. [terraform-aws-security-baseline](https://github.com/huy8114644/terraform-aws-security-baseline)
 > **Enterprise AWS Infrastructure as Code Compliant with CIS Benchmark 3.0**
-- Hardened EKS (Private cluster endpoint, envelope encryption with KMS CMK, Bottlerocket nodes).
-- Secure VPC (Flow Logs enabled, S3 VPC Gateway Endpoints, isolated database subnets).
-- Enforces Checkov, tfsec, and tflint compliance gates in CI with 0 High/Critical violations.
+- Independent Terraform modules for VPC flow logging, private EKS control-plane inputs, encrypted S3, WAF and GuardDuty.
+- Local formatting and module validation with advisory security scanners.
+- No deployment root, AWS apply, live drift assertion or CIS certification is claimed.
 
 ---
 
