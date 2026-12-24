@@ -130,6 +130,24 @@ flowchart LR
 - Produce review reports and estimated monthly savings with documented assumptions.
 - Offline fixtures and mocked AWS tests; findings require owner review before any cleanup.
 
+### 7. [supply-chain-provenance-attestation-lab](https://github.com/huy8114644/supply-chain-provenance-attestation-lab)
+> **Offline Software Supply-Chain Provenance and Attestation Lab**
+- Bind an artifact digest to an SPDX SBOM, in-toto/SLSA-style provenance and a detached signature.
+- Reject unsigned, tampered, wrong-builder and unsupported-predicate evidence with deterministic tests.
+- Provide a documented handoff to Cosign, OCI registries and Kubernetes admission without claiming those integrations are present.
+
+### 8. [security-observability-detection-lab](https://github.com/huy8114644/security-observability-detection-lab)
+> **Fixture-Driven Security Detection and Observability Lab**
+- Normalize synthetic security events and evaluate failed-login, privileged-action, policy-denial and SLO-burn rules.
+- Correlate detections with event IDs and trace IDs across OpenTelemetry, Prometheus, Loki, Tempo and Grafana.
+- Keep remediation out of scope and label fixture output clearly before any production ingestion is added.
+
+### 9. [resilience-backup-restore-lab](https://github.com/huy8114644/resilience-backup-restore-lab)
+> **Backup, Restore and Recovery Objective Verification Lab**
+- Generate checksum-backed backup manifests and validate clean-room restores after source failure injection.
+- Measure local RPO/RTO evidence and reject tampered backup data.
+- Keep cloud durability, encryption, immutable retention and production recovery operations explicitly out of scope.
+
 ## 📊 GitHub Security & Activity Analytics
 
 <p align="center">
