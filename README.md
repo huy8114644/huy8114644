@@ -25,6 +25,7 @@ My core focus is designing and operating **Automated Security Golden Paths & SOA
 - ☁️ **Cloud Infrastructure as Code:** Terraform AWS security modules reviewed with formatting, validation and advisory scanner gates.
 - 📡 **Security Observability:** Deterministic detection rules with event IDs, trace IDs, Prometheus alert rules and local Grafana/Loki/Tempo review.
 - ⚡ **Security Automation & SOAR:** Fixture-driven Python remediation handlers with mocked tests and documented production integration requirements.
+- 🧯 **Resilience & Recovery:** Checksum-backed backup manifests, clean-room restore verification, failure injection and measured local RPO/RTO evidence.
 
 ---
 
